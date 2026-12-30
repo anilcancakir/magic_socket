@@ -18,7 +18,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  magic: ^1.0.0
+  magic: ">=1.0.0 <3.0.0"
   dowel: ^1.0.0
   web_socket_channel: ^3.0.3
 

@@ -18,7 +18,7 @@ flutter pub add magic_socket
 dart run magic:dowel plugin:install magic_socket
 ```
 
-Requires Dart >=3.13, Flutter >=3.47 and `magic` ^1.0.0. The installer adds `BroadcastServiceProvider` to `lib/config/app.dart` and `() => broadcastingConfig` to the `configFactories` of `lib/main.dart`; it publishes no config. Import only `package:magic_socket/magic_socket.dart`. Set `.env`:
+Requires Dart >=3.13, Flutter >=3.47 and `magic` >=1.0.0 <3.0.0. The installer adds `BroadcastServiceProvider` to `lib/config/app.dart` and `() => broadcastingConfig` to the `configFactories` of `lib/main.dart`; it publishes no config. Import only `package:magic_socket/magic_socket.dart`. Set `.env`:
 
 ```dotenv
 BROADCAST_CONNECTION=reverb

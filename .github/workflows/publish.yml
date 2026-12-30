@@ -74,7 +74,7 @@ jobs:
       # pubspec"; an unreachable homepage or documentation URL only warns.
       - name: Require full pub.dev points (pana)
         run: |
-          dart pub global activate pana 0.23.13
+          dart pub global activate pana 0.23.20
           dart pub global run pana --no-warning --exit-code-threshold 0 .
 
       # Runs before the irreversible publish: a tag without a `## [<version>]`
